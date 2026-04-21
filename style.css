@@ -1,0 +1,388 @@
+/* RESET & GLOBAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: lab(100% 0.01 -0.01);
+    color: #333;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.mt-2 { margin-top: 1.5rem; }
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+    border: none;
+}
+
+.btn-blue {
+    background-color: #2948ff; /* Warna biru Galaxtic */
+    color: #fff;
+}
+
+.btn-blue:hover {
+    background-color: #1c35c4;
+}
+
+.btn-large {
+    padding: 15px 30px;
+    font-size: 1rem;
+}
+
+.btn-full {
+    width: 100%;
+    padding: 15px;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background-color: #ebf3ff; /* Warna biru sangat muda */
+    border-bottom: 2px solid #2948ff;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 5rem 5%;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    position: relative;
+}
+
+/* Overlay agar teks tetap terbaca jika gambar background terang */
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 50, 150, 0.5); /* Efek warna kebiruan transparan */
+    z-index: 1;
+}
+
+.hero-content, .hero-video-box {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero p {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    line-height: 1.5;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+.hero-video-box {
+    width: 60%;
+    max-width: 700px;
+    height: 350px;
+    background-color: #000;
+    margin: 3rem auto 0;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.hero-video-box img {
+    max-width: 50%;
+}
+
+/* KENAPA HARUS TOP UP (WHY US) */
+.why-us {
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 4rem 5%;
+}
+
+.split-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+}
+
+.why-us h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.feat-item h4 {
+    font-size: 1.1rem;
+    color: #fff;
+    margin-bottom: 0.3rem;
+}
+
+.feat-item p {
+    font-size: 0.85rem;
+    color: #d1d9ff;
+    line-height: 1.4;
+}
+
+.image-content img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 10px;
+    border: 3px solid #481449; /* Border ungu kemerahan sesuai desain */
+    box-shadow: 0 0 20px rgba(255, 0, 100, 0.3);
+}
+
+/* SERVICES GRID */
+.services {
+    padding: 5rem 5%;
+    background-size: cover;
+    background-position: center;
+}
+
+.services h2 {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.services > .text-center > p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 3rem;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    padding: 0;
+}
+
+.card {
+    background: #dce7ff; /* Latar biru muda card */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border: 2px solid #a8c3ff;
+}
+
+.card-icon {
+    background: #5a7fff; /* Latar biru icon */
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 2px solid #fff;
+    padding: 20px;
+}
+
+.card-icon img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.card-body {
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.card-body h4 {
+    margin-bottom: 0.8rem;
+    font-size: 1.1rem;
+}
+
+.card-body p {
+    font-size: 0.8rem;
+    color: #444;
+    line-height: 1.4;
+}
+
+/* MEMBERSHIP SPLIT */
+.split-flex-no-gap {
+    display: flex;
+    align-items: stretch;
+}
+
+.membership-banner {
+    flex: 1;
+    background-color: #0b1120; /* Jika gambar gagal load */
+}
+
+.membership-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.membership-text {
+    flex: 1;
+    background-color: #dce7ff; /* Biru muda */
+    padding: 4rem 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.membership-text h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
+
+.membership-text p {
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.membership-text ul {
+    list-style: none;
+    margin-bottom: 1rem;
+}
+
+.membership-text ul li {
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+/* SIGN UP FORM */
+.signup-form {
+    padding: 5rem 5%;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+}
+
+.signup-form h3 {
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+}
+
+.signup-form form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.signup-form input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    background: #e6efff;
+    font-size: 1rem;
+}
+
+/* FOOTER */
+footer {
+    padding: 4rem 5% 2rem;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    padding-bottom: 2rem;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.footer-logo {
+    margin: 0 2rem;
+}
+
+.copyright {
+    font-size: 0.8rem;
+    color: #add8e6;
+}
+
+/* RESPONSIVE MEDIA QUERIES */
+@media (max-width: 850px) {
+    .split-flex, .split-flex-no-gap {
+        flex-direction: column;
+    }
+    
+    .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .hero-video-box {
+        width: 90%;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 500px) {
+    .grid-4 {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero h1 {
+        font-size: 2rem;
+    }
+}
